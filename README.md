@@ -1,4 +1,4 @@
-
+##AI do tworzenia streszczeń książek w plikach pdf, txt
 ## Funkcje
 - Wgrywanie plików `.pdf` oraz `.txt` w przeglądarce (przeciągnij i upuść).
 - Wyciąganie tekstu z dokumentów PDF i podgląd podstawowych statystyk (liczba stron i słów).
